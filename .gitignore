@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+build/
+dist/
+
+# Entorno / editor
+.env
+*.code-workspace
+.vscode/
+.idea/
+
+# Datos y artefactos locales
+data/
+logs/
+*.log
+*.db
+*.sqlite
+.ipynb_checkpoints/
